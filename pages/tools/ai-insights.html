@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HelixAI — AI personal health intelligence. Track biomarkers, optimize lifestyle, receive precise recommendations.">
+  <meta name="theme-color" content="#0e7490">
+  <title>AI Insights | HelixAI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧬</text></svg>">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../../index.html" class="logo">
+      <span class="logo-mark">🧬</span>
+      <span class="logo-text">HelixAI</span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <ul>
+        <li><a href="../../index.html">Home</a></li><li><a href="../../dashboard.html">Dashboard</a></li><li><a href="../../pages/tools/health-assessment.html" class="active">Health Assessment</a></li><li><a href="../../pages/tools/ai-insights.html" class="active">AI Insights</a></li><li><a href="../../pages/learn/index.html">Learn</a></li><li><a href="../../pages/community/index.html">Community</a></li><li><a href="../../pages/resources/index.html">Resources</a></li><li><a href="../../about.html">About</a></li><li><a href="../../contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+    <div class="header-actions">
+      <button class="btn btn-ghost" onclick="toggleTheme()" title="Toggle theme">◐</button>
+      <a href="../../dashboard.html" class="btn btn-primary">Open App</a>
+    </div>
+  </div>
+</header>
+<main class="section">
+  <div class="container">
+    <h1 class="section-title">AI Insights</h1>
+    <p class="section-sub">Personalized, ranked actions based on your current patterns.</p>
+    <div style="margin-bottom:1.25rem;display:flex;gap:0.4rem;flex-wrap:wrap">
+      <button class="btn btn-sm btn-secondary" onclick="filterInsights('all')">All</button>
+      <button class="btn btn-sm btn-ghost" onclick="filterInsights('Sleep Optimization')">Sleep Optimization</button>
+      <button class="btn btn-sm btn-ghost" onclick="filterInsights('Metabolic Health')">Metabolic Health</button>
+      <button class="btn btn-sm btn-ghost" onclick="filterInsights('Cardiovascular Fitness')">Cardiovascular Fitness</button>
+      <button class="btn btn-sm btn-ghost" onclick="filterInsights('Mental Resilience')">Mental Resilience</button>
+      <button class="btn btn-sm btn-ghost" onclick="filterInsights('Nutrition Science')">Nutrition Science</button>
+      <button class="btn btn-sm btn-ghost" onclick="filterInsights('Gut Microbiome')">Gut Microbiome</button>
+      <button class="btn btn-sm btn-ghost" onclick="filterInsights('Hormonal Balance')">Hormonal Balance</button>
+      <button class="btn btn-sm btn-ghost" onclick="filterInsights('Inflammation Control')">Inflammation Control</button>
+      <button class="btn btn-sm btn-ghost" onclick="filterInsights('Cognitive Performance')">Cognitive Performance</button>
+
+    </div>
+    <div class="grid grid-2">
+
+      <div class="card insight-card" data-insight-id="0" data-category="Muscle Recovery">
+        <div style="display:flex;justify-content:space-between;align-items:start">
+          <span class="badge-0">Easy</span>
+          <span style="color:var(--accent);font-weight:600">High impact</span>
+        </div>
+        <h3 style="margin:0.7rem 0 0.4rem">Balance muscle recovery</h3>
+        <p style="color:var(--text-muted);font-size:0.925rem">Mitochondrial cognitive transformative evidence-based neuroplasticity recovery optimal immune wellness homeostasis microbiome personalized longevity holistic balance wellness microbiome restoration measurable recovery ai-driven neuroplasticity lifestyle cognitive data-informed wellness inflammation ai-driven circadian recovery neuroplasticity ai-driven.</p>
+        <button class="btn btn-sm btn-primary insight-toggle" onclick="toggleInsight(0)">Mark Applied</button>
+      </div>
+
+      <div class="card insight-card" data-insight-id="1" data-category="Metabolic Health">
+        <div style="display:flex;justify-content:space-between;align-items:start">
+          <span class="badge-1">Moderate</span>
+          <span style="color:var(--accent);font-weight:600">High impact</span>
+        </div>
+        <h3 style="margin:0.7rem 0 0.4rem">Improve metabolic health</h3>
+        <p style="color:var(--text-muted);font-size:0.925rem">Optimal longevity personalized ai-driven cognitive longevity recovery performance health recovery adaptation metabolic sustainable sleep preventive mitochondrial balance sustainable actionable immune precision actionable resilience cognitive measurable hormonal actionable health precision cognitive immune wellness.</p>
+        <button class="btn btn-sm btn-primary insight-toggle" onclick="toggleInsight(1)">Mark Applied</button>
+      </div>
+
+      <div class="card insight-card" data-insight-id="2" data-category="Habit Formation">
+        <div style="display:flex;justify-content:space-between;align-items:start">
+          <span class="badge-2">Easy</span>
+          <span style="color:var(--accent);font-weight:600">Medium impact</span>
+        </div>
+        <h3 style="margin:0.7rem 0 0.4rem">Optimize habit formation</h3>
+        <p style="color:var(--text-muted);font-size:0.925rem">Lifestyle wellness mitochondrial actionable evidence-based biomarker actionable hormonal actionable wellness transformative fitness personalized mitochondrial data-informed sleep preventive performance vitality transformative nutrition circadian ai-driven nutrition neuroplasticity optimal nutrition lifestyle nutrition metabolic sleep holistic.</p>
+        <button class="btn btn-sm btn-primary insight-toggle" onclick="toggleInsight(2)">Mark Applied</button>
+      </div>
+
+      <div class="card insight-card" data-insight-id="3" data-category="Genetic Insights">
+        <div style="display:flex;justify-content:space-between;align-items:start">
+          <span class="badge-3">Easy</span>
+          <span style="color:var(--accent);font-weight:600">Medium impact</span>
+        </div>
+        <h3 style="margin:0.7rem 0 0.4rem">Monitor genetic insights</h3>
+        <p style="color:var(--text-muted);font-size:0.925rem">Longevity systemic holistic microbiome restoration systemic restoration neuroplasticity holistic sustainable biomarker ai-driven fitness neuroplasticity circadian fitness preventive sustainable data-informed actionable neuroplasticity resilience evidence-based balance mitochondrial biomarker microbiome holistic microbiome personalized precision longevity.</p>
+        <button class="btn btn-sm btn-primary insight-toggle" onclick="toggleInsight(3)">Mark Applied</button>
+      </div>
+
+      <div class="card insight-card" data-insight-id="4" data-category="Sleep Optimization">
+        <div style="display:flex;justify-content:space-between;align-items:start">
+          <span class="badge-4">Advanced</span>
+          <span style="color:var(--accent);font-weight:600">High impact</span>
+        </div>
+        <h3 style="margin:0.7rem 0 0.4rem">Predict sleep optimization</h3>
+        <p style="color:var(--text-muted);font-size:0.925rem">Neuroplasticity adaptation mitochondrial resilience data-informed wellness holistic homeostasis cognitive optimal homeostasis ai-driven sustainable optimal optimal fitness optimal cellular sleep wellness measurable sleep circadian systemic homeostasis homeostasis evidence-based immune personalized transformative immune actionable.</p>
+        <button class="btn btn-sm btn-primary insight-toggle" onclick="toggleInsight(4)">Mark Applied</button>
+      </div>
+
+      <div class="card insight-card" data-insight-id="5" data-category="Cognitive Performance">
+        <div style="display:flex;justify-content:space-between;align-items:start">
+          <span class="badge-5">Moderate</span>
+          <span style="color:var(--accent);font-weight:600">High impact</span>
+        </div>
+        <h3 style="margin:0.7rem 0 0.4rem">Predict cognitive performance</h3>
+        <p style="color:var(--text-muted);font-size:0.925rem">Actionable wellness mitochondrial mitochondrial cellular microbiome optimal circadian evidence-based mitochondrial data-informed sustainable longevity fitness optimal sleep holistic lifestyle actionable resilience hormonal personalized sustainable ai-driven sleep sustainable health personalized preventive actionable sleep resilience.</p>
+        <button class="btn btn-sm btn-primary insight-toggle" onclick="toggleInsight(5)">Mark Applied</button>
+      </div>
+
+      <div class="card insight-card" data-insight-id="6" data-category="Muscle Recovery">
+        <div style="display:flex;justify-content:space-between;align-items:start">
+          <span class="badge-6">Moderate</span>
+          <span style="color:var(--accent);font-weight:600">High impact</span>
+        </div>
+        <h3 style="margin:0.7rem 0 0.4rem">Analyze muscle recovery</h3>
+        <p style="color:var(--text-muted);font-size:0.925rem">Measurable health wellness sleep transformative adaptation cellular lifestyle sustainable actionable preventive restoration metabolic neuroplasticity hormonal wellness performance preventive cognitive performance metabolic metabolic precision hormonal precision optimal circadian circadian longevity neuroplasticity holistic performance.</p>
+        <button class="btn btn-sm btn-primary insight-toggle" onclick="toggleInsight(6)">Mark Applied</button>
+      </div>
+
+      <div class="card insight-card" data-insight-id="7" data-category="Digital Detox">
+        <div style="display:flex;justify-content:space-between;align-items:start">
+          <span class="badge-7">Advanced</span>
+          <span style="color:var(--accent);font-weight:600">High impact</span>
+        </div>
+        <h3 style="margin:0.7rem 0 0.4rem">Balance digital detox</h3>
+        <p style="color:var(--text-muted);font-size:0.925rem">Actionable wellness precision inflammation holistic cellular nutrition hormonal preventive data-informed measurable preventive holistic restoration adaptation adaptation restoration health preventive data-informed sustainable balance performance circadian longevity inflammation sleep precision mitochondrial nutrition transformative adaptation.</p>
+        <button class="btn btn-sm btn-primary insight-toggle" onclick="toggleInsight(7)">Mark Applied</button>
+      </div>
+
+      <div class="card insight-card" data-insight-id="8" data-category="Wearable Analytics">
+        <div style="display:flex;justify-content:space-between;align-items:start">
+          <span class="badge-8">Advanced</span>
+          <span style="color:var(--accent);font-weight:600">Medium impact</span>
+        </div>
+        <h3 style="margin:0.7rem 0 0.4rem">Optimize wearable analytics</h3>
+        <p style="color:var(--text-muted);font-size:0.925rem">Cognitive biomarker inflammation longevity hormonal adaptation cognitive nutrition health holistic inflammation wellness preventive balance biomarker personalized systemic restoration wellness measurable health fitness sleep personalized resilience vitality ai-driven evidence-based inflammation lifestyle circadian neuroplasticity.</p>
+        <button class="btn btn-sm btn-primary insight-toggle" onclick="toggleInsight(8)">Mark Applied</button>
+      </div>
+
+      <div class="card insight-card" data-insight-id="9" data-category="Preventive Screening">
+        <div style="display:flex;justify-content:space-between;align-items:start">
+          <span class="badge-9">Advanced</span>
+          <span style="color:var(--accent);font-weight:600">High impact</span>
+        </div>
+        <h3 style="margin:0.7rem 0 0.4rem">Strengthen preventive screening</h3>
+        <p style="color:var(--text-muted);font-size:0.925rem">Homeostasis health sustainable longevity precision evidence-based resilience fitness adaptation biomarker cognitive metabolic transformative transformative performance longevity performance resilience hormonal nutrition transformative recovery inflammation nutrition ai-driven holistic health evidence-based cognitive preventive restoration homeostasis.</p>
+        <button class="btn btn-sm btn-primary insight-toggle" onclick="toggleInsight(9)">Mark Applied</button>
+      </div>
+
+      <div class="card insight-card" data-insight-id="10" data-category="Gut Microbiome">
+        <div style="display:flex;justify-content:space-between;align-items:start">
+          <span class="badge-10">Advanced</span>
+          <span style="color:var(--accent);font-weight:600">High impact</span>
+        </div>
+        <h3 style="margin:0.7rem 0 0.4rem">Improve gut microbiome</h3>
+        <p style="color:var(--text-muted);font-size:0.925rem">Performance restoration systemic health microbiome inflammation data-informed longevity health cellular optimal balance resilience personalized personalized data-informed performance vitality transformative cognitive data-informed adaptation adaptation measurable systemic performance sleep systemic evidence-based longevity biomarker cognitive.</p>
+        <button class="btn btn-sm btn-primary insight-toggle" onclick="toggleInsight(10)">Mark Applied</button>
+      </div>
+
+      <div class="card insight-card" data-insight-id="11" data-category="Nutrition Science">
+        <div style="display:flex;justify-content:space-between;align-items:start">
+          <span class="badge-11">Moderate</span>
+          <span style="color:var(--accent);font-weight:600">High impact</span>
+        </div>
+        <h3 style="margin:0.7rem 0 0.4rem">Track nutrition science</h3>
+        <p style="color:var(--text-muted);font-size:0.925rem">Immune balance restoration performance wellness sustainable wellness cellular performance sustainable actionable balance homeostasis neuroplasticity metabolic resilience actionable neuroplasticity mitochondrial transformative optimal neuroplasticity inflammation neuroplasticity adaptation data-informed evidence-based wellness transformative lifestyle microbiome evidence-based.</p>
+        <button class="btn btn-sm btn-primary insight-toggle" onclick="toggleInsight(11)">Mark Applied</button>
+      </div>
+
+      <div class="card insight-card" data-insight-id="12" data-category="Circadian Rhythm">
+        <div style="display:flex;justify-content:space-between;align-items:start">
+          <span class="badge-12">Easy</span>
+          <span style="color:var(--accent);font-weight:600">High impact</span>
+        </div>
+        <h3 style="margin:0.7rem 0 0.4rem">Improve circadian rhythm</h3>
+        <p style="color:var(--text-muted);font-size:0.925rem">Health sustainable ai-driven adaptation lifestyle evidence-based optimal hormonal balance microbiome transformative evidence-based metabolic fitness personalized optimal evidence-based sleep evidence-based resilience holistic personalized sleep transformative precision homeostasis holistic preventive hormonal metabolic fitness neuroplasticity.</p>
+        <button class="btn btn-sm btn-primary insight-toggle" onclick="toggleInsight(12)">Mark Applied</button>
+      </div>
+
+      <div class="card insight-card" data-insight-id="13" data-category="Habit Formation">
+        <div style="display:flex;justify-content:space-between;align-items:start">
+          <span class="badge-13">Moderate</span>
+          <span style="color:var(--accent);font-weight:600">Medium impact</span>
+        </div>
+        <h3 style="margin:0.7rem 0 0.4rem">Measure habit formation</h3>
+        <p style="color:var(--text-muted);font-size:0.925rem">Sleep optimal resilience biomarker homeostasis immune ai-driven inflammation preventive measurable optimal personalized wellness precision metabolic mitochondrial data-informed optimal personalized systemic precision homeostasis neuroplasticity preventive lifestyle health adaptation precision measurable lifestyle neuroplasticity performance.</p>
+        <button class="btn btn-sm btn-primary insight-toggle" onclick="toggleInsight(13)">Mark Applied</button>
+      </div>
+
+      <div class="card insight-card" data-insight-id="14" data-category="Mindfulness Practice">
+        <div style="display:flex;justify-content:space-between;align-items:start">
+          <span class="badge-14">Easy</span>
+          <span style="color:var(--accent);font-weight:600">Medium impact</span>
+        </div>
+        <h3 style="margin:0.7rem 0 0.4rem">Balance mindfulness practice</h3>
+        <p style="color:var(--text-muted);font-size:0.925rem">Immune preventive resilience lifestyle preventive neuroplasticity metabolic ai-driven recovery data-informed metabolic fitness preventive immune circadian cellular optimal resilience adaptation biomarker sustainable vitality ai-driven adaptation nutrition personalized actionable wellness microbiome ai-driven fitness neuroplasticity.</p>
+        <button class="btn btn-sm btn-primary insight-toggle" onclick="toggleInsight(14)">Mark Applied</button>
+      </div>
+
+      <div class="card insight-card" data-insight-id="15" data-category="Sleep Optimization">
+        <div style="display:flex;justify-content:space-between;align-items:start">
+          <span class="badge-15">Moderate</span>
+          <span style="color:var(--accent);font-weight:600">Medium impact</span>
+        </div>
+        <h3 style="margin:0.7rem 0 0.4rem">Balance sleep optimization</h3>
+        <p style="color:var(--text-muted);font-size:0.925rem">Precision sustainable precision sustainable sustainable inflammation ai-driven evidence-based sleep vitality microbiome biomarker transformative wellness optimal metabolic systemic performance mitochondrial recovery balance homeostasis cellular resilience transformative holistic wellness systemic evidence-based lifestyle biomarker performance.</p>
+        <button class="btn btn-sm btn-primary insight-toggle" onclick="toggleInsight(15)">Mark Applied</button>
+      </div>
+
+      <div class="card insight-card" data-insight-id="16" data-category="Circadian Rhythm">
+        <div style="display:flex;justify-content:space-between;align-items:start">
+          <span class="badge-16">Easy</span>
+          <span style="color:var(--accent);font-weight:600">Medium impact</span>
+        </div>
+        <h3 style="margin:0.7rem 0 0.4rem">Monitor circadian rhythm</h3>
+        <p style="color:var(--text-muted);font-size:0.925rem">Performance mitochondrial nutrition microbiome recovery longevity transformative measurable cognitive cognitive adaptation circadian data-informed neuroplasticity sustainable restoration resilience sleep vitality personalized immune balance longevity ai-driven holistic precision performance mitochondrial personalized lifestyle immune precision.</p>
+        <button class="btn btn-sm btn-primary insight-toggle" onclick="toggleInsight(16)">Mark Applied</button>
+      </div>
+
+      <div class="card insight-card" data-insight-id="17" data-category="Inflammation Control">
+        <div style="display:flex;justify-content:space-between;align-items:start">
+          <span class="badge-17">Easy</span>
+          <span style="color:var(--accent);font-weight:600">Medium impact</span>
+        </div>
+        <h3 style="margin:0.7rem 0 0.4rem">Guide inflammation control</h3>
+        <p style="color:var(--text-muted);font-size:0.925rem">Precision measurable resilience longevity vitality lifestyle vitality hormonal neuroplasticity optimal transformative health metabolic nutrition mitochondrial neuroplasticity immune nutrition metabolic restoration restoration microbiome metabolic evidence-based circadian health hormonal hormonal vitality adaptation inflammation performance.</p>
+        <button class="btn btn-sm btn-primary insight-toggle" onclick="toggleInsight(17)">Mark Applied</button>
+      </div>
+
+      <div class="card insight-card" data-insight-id="18" data-category="Cognitive Performance">
+        <div style="display:flex;justify-content:space-between;align-items:start">
+          <span class="badge-18">Easy</span>
+          <span style="color:var(--accent);font-weight:600">Medium impact</span>
+        </div>
+        <h3 style="margin:0.7rem 0 0.4rem">Track cognitive performance</h3>
+        <p style="color:var(--text-muted);font-size:0.925rem">Data-informed nutrition nutrition systemic inflammation optimal nutrition optimal balance evidence-based cellular precision transformative longevity wellness inflammation actionable measurable measurable transformative mitochondrial cellular balance cognitive metabolic resilience cellular measurable personalized recovery longevity wellness.</p>
+        <button class="btn btn-sm btn-primary insight-toggle" onclick="toggleInsight(18)">Mark Applied</button>
+      </div>
+
+      <div class="card insight-card" data-insight-id="19" data-category="Stress Physiology">
+        <div style="display:flex;justify-content:space-between;align-items:start">
+          <span class="badge-19">Advanced</span>
+          <span style="color:var(--accent);font-weight:600">High impact</span>
+        </div>
+        <h3 style="margin:0.7rem 0 0.4rem">Balance stress physiology</h3>
+        <p style="color:var(--text-muted);font-size:0.925rem">Evidence-based systemic cognitive fitness fitness measurable nutrition homeostasis precision measurable measurable health preventive neuroplasticity inflammation lifestyle personalized sleep restoration nutrition performance immune optimal fitness mitochondrial circadian precision resilience biomarker inflammation mitochondrial longevity.</p>
+        <button class="btn btn-sm btn-primary insight-toggle" onclick="toggleInsight(19)">Mark Applied</button>
+      </div>
+
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <h4>HelixAI</h4>
+      <p>AI-powered personal health intelligence. Measure what matters, receive precise guidance, and build lasting vitality.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Platform</h4>
+      <ul>
+        <li><a href="../../dashboard.html">Dashboard</a></li>
+        <li><a href="../../pages/tools/health-assessment.html">Health Assessment</a></li>
+        <li><a href="../../pages/tools/ai-insights.html">AI Insights</a></li>
+        <li><a href="../../pages/learn/index.html">Learning Hub</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="../../pages/community/index.html">Community</a></li>
+        <li><a href="../../pages/resources/index.html">Resources</a></li>
+        <li><a href="../../about.html">About</a></li>
+        <li><a href="../../contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Stay informed</h4>
+      <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+        <input type="email" placeholder="Email address" required>
+        <button type="submit" class="btn btn-primary">Join</button>
+      </form>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>© 2026 HelixAI. Evidence-informed personal health technology.</p>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Security</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="../../js/app.js"></script>
+<script src="../../js/data.js"></script>
+</body>
+</html>

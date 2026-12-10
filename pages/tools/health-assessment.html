@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HelixAI — AI personal health intelligence. Track biomarkers, optimize lifestyle, receive precise recommendations.">
+  <meta name="theme-color" content="#0e7490">
+  <title>Health Assessment | HelixAI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧬</text></svg>">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../../index.html" class="logo">
+      <span class="logo-mark">🧬</span>
+      <span class="logo-text">HelixAI</span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <ul>
+        <li><a href="../../index.html">Home</a></li><li><a href="../../dashboard.html">Dashboard</a></li><li><a href="../../pages/tools/health-assessment.html" class="active">Health Assessment</a></li><li><a href="../../pages/tools/ai-insights.html" class="active">AI Insights</a></li><li><a href="../../pages/learn/index.html">Learn</a></li><li><a href="../../pages/community/index.html">Community</a></li><li><a href="../../pages/resources/index.html">Resources</a></li><li><a href="../../about.html">About</a></li><li><a href="../../contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+    <div class="header-actions">
+      <button class="btn btn-ghost" onclick="toggleTheme()" title="Toggle theme">◐</button>
+      <a href="../../dashboard.html" class="btn btn-primary">Open App</a>
+    </div>
+  </div>
+</header>
+<main class="section">
+  <div class="container" style="max-width:680px">
+    <h1 class="section-title">Health Assessment</h1>
+    <p class="section-sub">A quick composite view of lifestyle drivers. Results stay in your browser.</p>
+    <form id="assessForm" class="card" onsubmit="runHealthAssessment(event)">
+      <div class="form-group">
+        <label>Average sleep (hours / night)</label>
+        <input type="number" name="sleep" class="form-control" value="7" min="3" max="12" step="0.5">
+      </div>
+      <div class="form-group">
+        <label>Perceived stress (1–10)</label>
+        <input type="number" name="stress" class="form-control" value="5" min="1" max="10">
+      </div>
+      <div class="form-group">
+        <label>Days of intentional activity / week</label>
+        <input type="number" name="activity" class="form-control" value="3" min="0" max="7">
+      </div>
+      <div class="form-group">
+        <label>Nutrition pattern</label>
+        <select name="nutrition" class="form-control">
+          <option value="mixed">Mixed / standard</option>
+          <option value="whole">Mostly whole-food focused</option>
+          <option value="plant">Predominantly plant-based</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-primary btn-lg">Calculate readiness</button>
+    </form>
+    <div id="assessResult"></div>
+    <div class="card" style="margin-top:1.75rem">
+      <h3>How scores are built</h3>
+      <p>Neuroplasticity microbiome systemic cellular biomarker inflammation evidence-based microbiome microbiome resilience cellular wellness ai-driven longevity sleep homeostasis lifestyle actionable biomarker fitness sustainable immune nutrition cognitive ai-driven performance balance inflammation wellness performance microbiome health homeostasis neuroplasticity ai-driven preventive microbiome neuroplasticity vitality transformative health sleep microbiome metabolic circadian homeostasis transformative cognitive performance balance lifestyle adaptation personalized actionable cognitive.</p>
+<p>Fitness cellular balance circadian optimal lifestyle recovery health restoration performance fitness microbiome nutrition homeostasis data-informed hormonal recovery wellness homeostasis biomarker metabolic adaptation balance data-informed mitochondrial balance microbiome transformative biomarker performance preventive homeostasis resilience cellular neuroplasticity holistic biomarker sustainable recovery optimal vitality holistic mitochondrial cellular biomarker inflammation fitness measurable metabolic adaptation holistic actionable microbiome optimal microbiome.</p>
+<p>Cognitive biomarker balance biomarker metabolic measurable personalized fitness biomarker cognitive ai-driven restoration hormonal immune balance lifestyle personalized inflammation cognitive adaptation recovery measurable metabolic measurable recovery recovery neuroplasticity data-informed vitality metabolic evidence-based measurable recovery ai-driven systemic mitochondrial cellular sustainable personalized hormonal evidence-based homeostasis adaptation sleep sustainable inflammation precision mitochondrial adaptation metabolic data-informed ai-driven microbiome holistic preventive.</p>
+      <table class='data-table'><thead><tr><th>Metric</th><th>Current</th><th>Optimal Range</th><th>Status</th><th>AI Insight</th></tr></thead><tbody>
+<tr><td>Blood Biomarkers 1</td><td>60</td><td>74–156</td><td>Action</td><td>Wellness data-informed preventive neuroplasticity circadian precision evidence-based biomarker cognitive.</td></tr>
+<tr><td>Joint Health 2</td><td>98</td><td>108–200</td><td>Action</td><td>Performance vitality measurable preventive transformative cognitive immune fitness resilience.</td></tr>
+<tr><td>Genetic Insights 3</td><td>55</td><td>99–138</td><td>Optimal</td><td>Microbiome ai-driven evidence-based cellular cognitive adaptation inflammation lifestyle metabolic.</td></tr>
+<tr><td>Immune Function 4</td><td>152</td><td>96–132</td><td>Optimal</td><td>Evidence-based restoration longevity hormonal mitochondrial precision biomarker immune ai-driven.</td></tr>
+<tr><td>Social Connection 5</td><td>113</td><td>91–165</td><td>Optimal</td><td>Wellness homeostasis immune restoration microbiome nutrition homeostasis transformative circadian.</td></tr>
+<tr><td>Muscle Recovery 6</td><td>128</td><td>103–193</td><td>Monitor</td><td>Data-informed sustainable transformative lifestyle nutrition evidence-based vitality cognitive optimal.</td></tr>
+<tr><td>Epigenetic Lifestyle 7</td><td>158</td><td>107–164</td><td>Monitor</td><td>Cellular performance optimal inflammation longevity longevity adaptation evidence-based lifestyle.</td></tr>
+</tbody></table>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <h4>HelixAI</h4>
+      <p>AI-powered personal health intelligence. Measure what matters, receive precise guidance, and build lasting vitality.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Platform</h4>
+      <ul>
+        <li><a href="../../dashboard.html">Dashboard</a></li>
+        <li><a href="../../pages/tools/health-assessment.html">Health Assessment</a></li>
+        <li><a href="../../pages/tools/ai-insights.html">AI Insights</a></li>
+        <li><a href="../../pages/learn/index.html">Learning Hub</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="../../pages/community/index.html">Community</a></li>
+        <li><a href="../../pages/resources/index.html">Resources</a></li>
+        <li><a href="../../about.html">About</a></li>
+        <li><a href="../../contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Stay informed</h4>
+      <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+        <input type="email" placeholder="Email address" required>
+        <button type="submit" class="btn btn-primary">Join</button>
+      </form>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>© 2026 HelixAI. Evidence-informed personal health technology.</p>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Security</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="../../js/app.js"></script>
+<script src="../../js/data.js"></script>
+</body>
+</html>

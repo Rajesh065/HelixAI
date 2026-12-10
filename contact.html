@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HelixAI — AI personal health intelligence. Track biomarkers, optimize lifestyle, receive precise recommendations.">
+  <meta name="theme-color" content="#0e7490">
+  <title>Contact | HelixAI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧬</text></svg>">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-mark">🧬</span>
+      <span class="logo-text">HelixAI</span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <ul>
+        <li><a href="index.html">Home</a></li><li><a href="dashboard.html">Dashboard</a></li><li><a href="pages/tools/health-assessment.html">Health Assessment</a></li><li><a href="pages/tools/ai-insights.html">AI Insights</a></li><li><a href="pages/learn/index.html">Learn</a></li><li><a href="pages/community/index.html">Community</a></li><li><a href="pages/resources/index.html">Resources</a></li><li><a href="about.html">About</a></li><li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+    <div class="header-actions">
+      <button class="btn btn-ghost" onclick="toggleTheme()" title="Toggle theme">◐</button>
+      <a href="dashboard.html" class="btn btn-primary">Open App</a>
+    </div>
+  </div>
+</header>
+<main class="section">
+  <div class="container" style="max-width:560px">
+    <h1 class="section-title">Contact</h1>
+    <p class="section-sub">Partnerships, support or feedback.</p>
+    <form class="card" onsubmit="event.preventDefault();alert('Message received (demo)');this.reset();">
+      <div class="form-group"><label>Name</label><input class="form-control" required></div>
+      <div class="form-group"><label>Email</label><input type="email" class="form-control" required></div>
+      <div class="form-group"><label>Topic</label>
+        <select class="form-control"><option>General</option><option>Partnership</option><option>Support</option><option>Press</option></select>
+      </div>
+      <div class="form-group"><label>Message</label><textarea class="form-control" rows="5" required></textarea></div>
+      <button type="submit" class="btn btn-primary">Send</button>
+    </form>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <h4>HelixAI</h4>
+      <p>AI-powered personal health intelligence. Measure what matters, receive precise guidance, and build lasting vitality.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Platform</h4>
+      <ul>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="pages/tools/health-assessment.html">Health Assessment</a></li>
+        <li><a href="pages/tools/ai-insights.html">AI Insights</a></li>
+        <li><a href="pages/learn/index.html">Learning Hub</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="pages/community/index.html">Community</a></li>
+        <li><a href="pages/resources/index.html">Resources</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Stay informed</h4>
+      <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+        <input type="email" placeholder="Email address" required>
+        <button type="submit" class="btn btn-primary">Join</button>
+      </form>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>© 2026 HelixAI. Evidence-informed personal health technology.</p>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Security</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="js/app.js"></script>
+<script src="js/data.js"></script>
+</body>
+</html>
